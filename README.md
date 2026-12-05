@@ -7,6 +7,8 @@ A running log that keeps your training in a Google Sheet you already own, with t
 | [`desktop/`](desktop) | Next.js web app: dashboard, week planning, logging. Runs locally or always-on in Docker. |
 | [`android/`](android) | Phone app: the week at a glance, log a day, works offline. |
 
+See [DEMO.md](DEMO.md) for screenshots of both apps.
+
 The sheet stays the source of truth: both apps only read and write its cells, so you can keep editing it
 directly in Google Sheets too.
 
