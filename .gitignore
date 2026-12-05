@@ -1,0 +1,12 @@
+.DS_Store
+
+# Credentials: never commit these, wherever they end up in the repo.
+service-account*.json
+*.key.json
+.env
+.env.local
+.env.*.local
+*.pem
+*.p12
+*.jks
+*.keystore

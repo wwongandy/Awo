@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Awo's pixel heart. Generated from the same grid as public/awo-heart.svg. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#1E3A8A" android:pathData="M33,30h12v6h-12z M63,30h12v6h-12z M27,36h6v6h-6z M39,36h12v6h-12z M57,36h24v6h-24z M27,42h54v6h-54z M27,48h54v6h-54z M33,54h42v6h-42z M39,60h30v6h-30z M45,66h18v6h-18z M51,72h6v6h-6z" />
+    <path android:fillColor="#3B82F6" android:pathData="M33,36h6v6h-6z" />
+</vector>

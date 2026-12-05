@@ -1,0 +1,22 @@
+services:
+  running-log:
+    build: .
+    image: running-log
+    container_name: running-log
+    # Comes back after crashes, reboots and Docker restarts; only `docker compose down`/`stop` keeps it off.
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:4000:3000"
+    env_file:
+      - path: .env.local
+        required: false
+    volumes:
+      # Shared with `npm run dev`, so the sandbox copy is the same in both.
+      - ./.data:/app/.data
+      # Same relative path as in .env.local (GOOGLE_SERVICE_ACCOUNT_KEY_FILE=./service-account.json).
+      - type: bind
+        source: ./service-account.json
+        target: /app/service-account.json
+        read_only: true
+        bind:
+          create_host_path: false
